@@ -1,0 +1,32 @@
+1:Asus_4GB_GT970_Ekran_Kartý_:1500:1300:0:
+2:Kingston 16GB 4x4 DDR4 RAM:680:649:0:
+3:Gigabyt Z170M Anakart:560:460:0:
+4:550GB Samsung SSD HDD:480:470:879:
+5:LG 24" UHD Genis Monitor:540:520:3000:
+6:Msi Z92 Anakart:650:590:5001:
+7:Logitech Gamer Mouse:480:240:2009:
+8:Logitech K410 Gamer Klavye:320:299:0:
+9:Corsair 2400MHZ DDR4 8GB Ram:450:440:46:
+10:Asus 4GB GTX980 Ekran Karti:1600:1559:3:
+11:Cooler Master Half 915 Kasa:420:399:119:
+12:Intel Core i5 6520 Skylake Islemci:1120:1090:5:
+13:LG Curved UHD 28 inch Monitor:920:880:0:
+14:Corsair SIVI Islemci Sogutucu:420:400:0:
+15:Logitech Kalbosuz Mouse:40:37:4001:
+16:Thermake 750W 80PLUS Guc Kaynagi:340:330:60000:
+17:Asus GTX950 2GB OC Ekran Karti:500:250:0:
+18:Thermake F20 Kasa:320:300:0:
+19:Intel Core I7 Skylake Islemci:1200:1150:40000:
+20:Thermake Islemci Sogutucusu:190:5:0:
+21:GSKiL 8GB DDR4 2400MHZ RAM:440:420:23:
+22:Msi i3 Mini Pc:1200:1100:5:
+23:DTM30 120GB USB BELLEK:390:370:1100:
+24:Asus Sound Blaster Ses Karti:950:940:0:
+25:Logitech K510 Klavye:420:410:5:
+26:HYPER 500W Güç Kaynaðý:120:110:49:
+27:ZyXEL HDD Kutusu:250:240:
+28:4TB Huyky Sabit Disk:320:310:1000:
+29:Asus Z97 Anakart :620:610:0:
+30:Thelmark Gaming Mouse:420:410:0:
+31:Asus 4GB GTX980 Ekran Karti:1450:1400:0:
+32:Monster Tulpar T7 V3.1:4700:4680:0:
